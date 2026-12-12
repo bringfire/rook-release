@@ -7,7 +7,7 @@ sidebar:
 
 Skills are guided workflows. They orchestrate Rook's tools into multi-step
 processes: designing a Grasshopper definition, creating Chirp components, or
-organizing a file. Rook ships **9** of them.
+organizing a file. Rook ships **10** of them.
 
 You don't need to name a skill: describe the task and your assistant picks the
 matching one. To choose one yourself, type `/` in Claude and pick it from the menu
@@ -16,7 +16,7 @@ matching one. To choose one yourself, type `/` in Claude and pick it from the me
 :::note
 **Claude** gets the skills from the Rook plugin (**Customize → Plugins → Add
 marketplace** → `bringfire/rook-release`), in Chat, Cowork, and the Code tab.
-**ChatGPT** gets the same nine from the Rook installer. Other MCP clients get the
+**ChatGPT** gets the same ten from the Rook installer. Other MCP clients get the
 tools but not the skills. See [Plugin Overview](/rook-release/plugin/overview/).
 :::
 
@@ -31,6 +31,7 @@ work. See [The Design Cascade](/rook-release/modules/design-cascade/).
 | `/design-grasshopper` | Explore the idea, ask questions, produce a validated design document |
 | `/plan-grasshopper` | Turn that design into an exact, ordered build plan |
 | `/execute-grasshopper` | Build the plan in batches, checking errors as it goes |
+| `/grasshopper2` | Work with Rhino 9 Grasshopper 2 definitions, `.ghz` archives, GraphRoots, and `gh2_*` tools ([Grasshopper 2 Module](/rook-release/modules/grasshopper2/)) |
 
 :::tip[Paste this to your agent]
 ```text

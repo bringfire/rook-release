@@ -67,13 +67,13 @@ The same conversation can reach across Rook's modules. A few examples:
 > generates several variants, and drops the one you approve back into the document
 > as a PictureFrame.
 
-**Flythrough** — with the [Director](/rook-release/modules/director/) (RookVisionDirector)
+**Grasshopper 2** — on Rhino 9, see [Grasshopper 2 Module](/rook-release/modules/grasshopper2/)
 
-> **You:** “Fly the camera along this curve, hold focus on the tower, and package
-> an MP4.”
+> **You:** “Build a parametric louver canopy in Grasshopper 2, bake it to layers
+> with provenance, and inspect GraphRoots.”
 >
-> **Rook:** Resolves an explicit camera at every frame, renders the sequence as
-> clean per-frame transactions, and assembles it into an H.264 MP4.
+> **Rook:** Authors and runs the Grasshopper 2 definition in Rhino 9, bakes the
+> outputs with GraphRoots metadata attached, and keeps bake provenance live.
 
 ## Why it works
 
@@ -83,7 +83,7 @@ users rely on. You get the benefit of that expertise without having to learn it.
 
 ## What you need
 
-- **Rhino 8** on **Windows**
+- **Rhino 8** or **Rhino 9** on **Windows**
 - The **Claude** or **ChatGPT** desktop app (or another assistant that supports
   MCP)
 - An account/key for whichever AI model you prefer — Claude, GPT, or a local model

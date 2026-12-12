@@ -25,7 +25,7 @@ release.
 
 You don't have to wade through hundreds of models — Rook curates a working set:
 
-- **Image** — Nano Banana (Gemini) · Flux 2 Pro · GPT-Image-2 Edit · FLUX 2 (experimental)
+- **Image** — Nano Banana / Nano Banana 3 (Gemini & fal.ai) · GPT Image 2.6 · GPT-Image-2 Edit · Flux 2 Pro · FLUX 2 & FLUX 2 Edit (experimental)
 - **Video** — Veo · Seedance 2.0 · Kling v3 · PixVerse V6 (experimental)
 - **3D** — Hunyuan 3D 3.1 and mesh cleanup are planned roadmap lanes
 

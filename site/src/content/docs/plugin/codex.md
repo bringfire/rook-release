@@ -15,7 +15,7 @@ unrelated apps.
 The Rook installer sets everything up, with nothing to type:
 
 - It connects Rook to Codex.
-- It installs the same nine Rook skills that Claude gets from the plugin.
+- It installs the same ten Rook skills that Claude gets from the plugin.
 - It adds Rook's operating guidance (an `AGENTS.md` file).
 
 You can install the ChatGPT app before or after Rook. After installing or updating

@@ -7,7 +7,7 @@ mark a step PASS without showing me the tool output.
    exist at all, the config isn't registered (the installer writes it; I may just
    need to restart you). A small tool count is not a failure on its own — some
    profiles advertise a compact set.
-2. Rhino — make sure Rhino 8 is running, then call rhino_ping; expect "pong", then
+2. Rhino — make sure Rhino 8 or Rhino 9 is running, then call rhino_ping; expect "pong", then
    call rhino_sessions and confirm exactly one instance is bound. If ping fails:
    Rhino isn't running; the RookNative plugin didn't load (I can run ShowRookChat in
    Rhino to check); or the discovery file is stale — restarting Rhino rewrites it.
@@ -22,11 +22,10 @@ mark a step PASS without showing me the tool output.
    me to open it and retry rather than marking this FAILED. Once it reports
    available, tell me the version and canvas state and take a canvas snapshot.
 5. Skills — confirm the curated Rook skills are installed (under ~/.codex/skills)
-   and that AGENTS.md guidance is present. You should have the 11 user skills:
-   design-grasshopper, plan-grasshopper, execute-grasshopper, chirp, chirp-cascade,
-   design-road, masterplan-roads, capture-convention, clean-layers, project-setup,
-   twisted-column. If any are missing, tell me to re-run the Rook installer with
-   Codex support.
+   and that AGENTS.md guidance is present. You should have the 10 user skills:
+   design-grasshopper, plan-grasshopper, execute-grasshopper, grasshopper2, chirp,
+   chirp-cascade, capture-convention, clean-layers, project-setup, twisted-column.
+   If any are missing, tell me to re-run the Rook installer with Codex support.
 6. Clean up — delete the test sphere you created (and any test layer), then confirm
    the object count matches what you reported in step 3, so my document is left
    exactly as it was.

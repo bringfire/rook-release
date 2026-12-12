@@ -5,6 +5,10 @@ sidebar:
   order: 3
 ---
 
+:::note[Retired in Rook 1.9.0]
+Director is retired from Rook's MCP surface starting in **Rook 1.9.0**. For still and composited viewport workflows, see [RookVision](/rook-release/modules/rookvision/) and [Image Round-Trip](/rook-release/modules/image-round-trip/).
+:::
+
 **Director** turns your model into film. Author a camera move over the live scene,
 render an exact sequence of frames, and assemble them into a video — with every
 frame rendered as a clean, fully restored Rhino transaction.

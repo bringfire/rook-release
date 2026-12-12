@@ -9,7 +9,7 @@ Rook is two things working together:
 
 1. **Rook's tools**: the nearly 400 MCP tools your assistant uses to operate Rhino
    and Grasshopper. The installer connects them to Claude and ChatGPT.
-2. **Rook's skills**: nine guided workflows that turn those tools into coherent
+2. **Rook's skills**: ten guided workflows that turn those tools into coherent
    design sessions. This is the part that makes Rook feel like it knows how to
    design, not just how to click. See [Skills That Ship](/rook-release/plugin/skills/).
 
@@ -30,7 +30,7 @@ check them.
 
 ## What's in the plugin
 
-The Claude plugin contains the nine skills and nothing else: no hooks and no
+The Claude plugin contains the ten skills and nothing else: no hooks and no
 programs. It's published from the
 [rook-release repository](https://github.com/bringfire/rook-release) through
 `.claude-plugin/marketplace.json`.
