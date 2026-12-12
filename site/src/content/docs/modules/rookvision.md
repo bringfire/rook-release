@@ -58,21 +58,26 @@ images, prompt enhancement, and Veo 3.1 video in two cases:
 A job Google has already accepted is never sent a second time. Video from
 reference images and Veo 2.0 / 3.0 have no fal.ai fallback.
 
-## More fal.ai models
+## More fal.ai models & Rook 1.9.0 media tools
 
-With a fal.ai key stored, RookVision also offers two models that run on fal.ai
-directly. Both are marked experimental and are text-only: they do not take a
-viewport or a source image.
+With a fal.ai key stored, RookVision offers additional models that run on fal.ai
+directly, plus expanded local media workflows in Rook 1.9.0:
 
-- **FLUX 2** (text to image) — image size, steps, guidance, acceleration, and
-  format.
-- **PixVerse V6** (text to video) — length, resolution, aspect ratio, audio,
-  negative prompt, style, and prompt optimization.
+- **Nano Banana 3** endpoints — image generation, upsample, segment, dense
+  perception, and layer decomposition (with multi-layer preview in the panel).
+- **GPT Image 2.6** (Flare / Sunburst) and **FLUX 2 edit** — high-control image
+  generation and editing alongside **FLUX 2** (experimental text-to-image, quoted at
+  up to USD 0.024 per image).
+- **PixVerse V6** (text to video, experimental) — length, resolution, aspect ratio,
+  audio, negative prompt, style, and prompt optimization, quoted per second by
+  resolution and audio.
+- **Local image import & `Rook.GhMedia`** — bring local images into RookVision and
+  use the `Rook.GhMedia` Grasshopper plugin with native Rhino Z-buffer depth pass
+  capture for compositing and Camera Rig workflows.
 
-Each model shows its own controls in the panel, and every job is quoted before it
-runs. FLUX 2 is quoted at up to USD 0.024 per image; PixVerse V6 is quoted per
-second, by resolution and audio. Agents get the same models, controls, and quotes
-through Rook's image and video tools.
+Each model shows its own controls in the panel, and every paid job is quoted before
+it runs. Agents get the same models, controls, and quotes through Rook's image and
+video tools.
 
 ## Status
 

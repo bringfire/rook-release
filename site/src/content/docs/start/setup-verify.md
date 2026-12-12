@@ -27,9 +27,9 @@ Report each step as PASS or FAIL, with the exact error text for any failure.
 
 **What a pass looks like:** `rhino_ping` returns `pong`, the document name and
 object count match what you see in Rhino, Grasshopper shows as available, and step 4
-lists nine skills: `capture-convention`, `chirp`, `chirp-cascade`, `clean-layers`,
-`design-grasshopper`, `execute-grasshopper`, `plan-grasshopper`, `project-setup`,
-and `twisted-column`. In Claude they're shown with a `rook:` prefix.
+lists ten skills: `capture-convention`, `chirp`, `chirp-cascade`, `clean-layers`,
+`design-grasshopper`, `execute-grasshopper`, `grasshopper2`, `plan-grasshopper`,
+`project-setup`, and `twisted-column`. In Claude they're shown with a `rook:` prefix.
 
 - If step 3 says Grasshopper isn't available, Grasshopper simply isn't open. Open
   it in Rhino and try again.
@@ -81,7 +81,7 @@ the prompt asks it to tell you what to open in File Explorer instead.
 |---|---|---|
 | The assistant has no Rook tools at all | The app wasn't fully restarted, or Rook's registration with Claude's desktop app is missing | Fully quit the app (from the icon near the clock) and reopen it. If Claude still has no Rook, see the next row |
 | Rook works in Claude's Code tab but not in Chat or Cowork | Rook's registration with Claude's desktop app is missing; Claude may have been installed or first opened after Rook | Open Claude once, fully quit it, run the Rook installer again with the Claude component selected, then reopen Claude |
-| `rhino_ping` fails | Rhino isn't running, or Rook didn't load in it | Start Rhino 8 from the Start menu. In Rhino, type `ShowRookChat`: if the panel opens, Rook is loaded |
+| `rhino_ping` fails | Rhino isn't running, or Rook didn't load in it | Start Rhino 8 or Rhino 9 from the Start menu. In Rhino, type `ShowRookChat`: if the panel opens, Rook is loaded |
 | Every Rook call hangs | Rhino is showing a dialog box | Switch to Rhino and close the dialog (a file picker, "Save changes?", or a command prompt) |
 | `gh_status` says not available | Grasshopper isn't open | Open Grasshopper and try again. This isn't an install problem |
 | Tools work but step 4 lists no skills | Claude: the plugin isn't added. ChatGPT: the Codex component wasn't installed | Claude: [add the plugin](/rook-release/start/install/#step-3--add-rooks-skills). ChatGPT: run the Rook installer again with the Codex component ticked |
