@@ -13,6 +13,8 @@ A direct build or edit request authorizes the bounded mutations needed to produc
 
 Execution owns mutation. It may consume a clear brief, an approved design, or an optional technical plan.
 
+> **Grasshopper 2 routing:** If the request targets a `.ghz` file, an active Grasshopper 2 document, or explicitly asks for Grasshopper 2 (never guess from Rhino 9 alone), hand off to `../grasshopper2/SKILL.md` and use the `gh2_*` tool surface instead of GH1 `gh_*` tools.
+
 ## Admit the Live Target
 
 Before mutation:

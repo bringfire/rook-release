@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import { grasshopper2SidebarGroup } from './src/gh2-sidebar.mjs';
 
 // Deployed to GitHub Pages under https://bringfire.github.io/rook-release/
 // so the base path must be "/rook-release/". When you later attach a custom
@@ -92,6 +93,7 @@ export default defineConfig({
             { label: 'Scene Graph', slug: 'modules/scene-graph' },
           ],
         },
+        grasshopper2SidebarGroup,
         {
           label: 'Intelligence',
           items: [
