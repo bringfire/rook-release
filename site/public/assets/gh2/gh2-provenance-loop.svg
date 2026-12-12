@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" role="img" aria-labelledby="gh2-prov-title gh2-prov-desc">
+  <title id="gh2-prov-title">Grasshopper 2 Bake Provenance and GraphRoots Loop</title>
+  <desc id="gh2-prov-desc">Illustrates baking GH2 outputs with Replace semantics, stamping rook.provenance.v1 metadata onto Rhino 9 objects, recording the SQLite provenance ledger, checking fresh versus superseded staleness, and exporting GraphRoots bundles.</desc>
+  <rect x="0" y="0" width="920" height="360" rx="14" fill="#faf8f5" stroke="#d8cfc4" stroke-width="1.5" />
+
+  <text x="32" y="40" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#1a1410">GH2 Bake Provenance &amp; GraphRoots Closed Loop</text>
+  <text x="32" y="62" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#5c5248">Re-baking with the same bake_key supersedes prior GUIDs while keeping provenance verifiable in Rhino 9 and SQLite.</text>
+
+  <!-- Step 1 -->
+  <rect x="32" y="96" width="196" height="214" rx="10" fill="#ffffff" stroke="#d8cfc4" stroke-width="1.5" />
+  <text x="48" y="124" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#1a1410">1. Solve &amp; Bake</text>
+  <text x="48" y="150" font-family="monospace" font-size="11.5" fill="#9a4d2c">gh2_bake(...)</text>
+  <text x="48" y="174" font-family="monospace" font-size="11" fill="#5c5248">execution_id: &lt;uuid4&gt;</text>
+  <text x="48" y="194" font-family="monospace" font-size="11" fill="#5c5248">bake_key: wall-panel</text>
+  <text x="48" y="214" font-family="monospace" font-size="11" fill="#5c5248">update_mode: replace|append</text>
+  <line x1="48" y1="234" x2="212" y2="234" stroke="#e8e1d7" stroke-width="1" />
+  <text x="48" y="256" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">Returns bakedRhinoGuids</text>
+  <text x="48" y="276" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">and deletedRhinoGuids</text>
+  <text x="48" y="296" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">on Replace re-bake.</text>
+
+  <line x1="228" y1="203" x2="262" y2="203" stroke="#9a4d2c" stroke-width="2" />
+  <polygon points="262,198 272,203 262,208" fill="#9a4d2c" />
+
+  <!-- Step 2 -->
+  <rect x="274" y="96" width="204" height="214" rx="10" fill="#ffffff" stroke="#9a4d2c" stroke-width="1.5" />
+  <text x="290" y="124" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#1a1410">2. Dual Stamp &amp; Ledger</text>
+  <text x="290" y="150" font-family="monospace" font-size="11.5" fill="#9a4d2c">rook.provenance.v1</text>
+  <text x="290" y="172" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">Compact &lt;= 512 B JSON</text>
+  <text x="290" y="192" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">stored in Rhino UserString</text>
+  <line x1="290" y1="214" x2="462" y2="214" stroke="#e8e1d7" stroke-width="1" />
+  <text x="290" y="238" font-family="monospace" font-size="11.5" fill="#1a1410">SQLite WAL Ledger</text>
+  <text x="290" y="260" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">Tracks bake_key, file_bytes</text>
+  <text x="290" y="280" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">hash, object GUIDs, and</text>
+  <text x="290" y="300" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">supersession chain.</text>
+
+  <line x1="478" y1="203" x2="512" y2="203" stroke="#2f5d62" stroke-width="2" />
+  <polygon points="512,198 522,203 512,208" fill="#2f5d62" />
+
+  <!-- Step 3 -->
+  <rect x="524" y="96" width="186" height="214" rx="10" fill="#ffffff" stroke="#2f5d62" stroke-width="1.5" />
+  <text x="540" y="124" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#1a1410">3. Live Verification</text>
+  <text x="540" y="150" font-family="monospace" font-size="11" fill="#2f5d62">gh2_provenance(verify_live)</text>
+  <rect x="540" y="170" width="154" height="52" rx="6" fill="#eef6f2" stroke="#2f5d62" stroke-width="1" />
+  <text x="550" y="191" font-family="monospace" font-size="11" font-weight="700" fill="#2f5d62">Bake 2: fresh</text>
+  <text x="550" y="210" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" fill="#5c5248">Present in Rhino &amp; current</text>
+  <rect x="540" y="236" width="154" height="58" rx="6" fill="#fdf2ee" stroke="#9a4d2c" stroke-width="1" />
+  <text x="550" y="257" font-family="monospace" font-size="11" font-weight="700" fill="#9a4d2c">Bake 1: stale</text>
+  <text x="550" y="276" font-family="monospace" font-size="10.5" fill="#5c5248">superseded_by_rebake</text>
+
+  <line x1="710" y1="203" x2="744" y2="203" stroke="#1a1410" stroke-width="2" />
+  <polygon points="744,198 754,203 744,208" fill="#1a1410" />
+
+  <!-- Step 4 -->
+  <rect x="756" y="96" width="132" height="214" rx="10" fill="#ffffff" stroke="#1a1410" stroke-width="1.5" />
+  <text x="770" y="124" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#1a1410">4. GraphRoots</text>
+  <text x="766" y="152" font-family="monospace" font-size="9" fill="#1a1410">gh2_graphroots_snapshot</text>
+  <text x="766" y="168" font-family="monospace" font-size="9" fill="#1a1410">gh2_graphroots_push</text>
+  <text x="770" y="200" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">Live == offline</text>
+  <text x="770" y="220" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">graph parity on</text>
+  <text x="770" y="240" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">saved .ghz files.</text>
+  <text x="770" y="276" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#2f5d62">Local bundle JSON</text>
+  <text x="770" y="294" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#2f5d62">export ready.</text>
+</svg>

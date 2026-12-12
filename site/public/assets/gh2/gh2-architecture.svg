@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" role="img" aria-labelledby="gh2-arch-title gh2-arch-desc">
+  <title id="gh2-arch-title">Rook Grasshopper 2 Architecture</title>
+  <desc id="gh2-arch-desc">Shows how MCP clients connect to 21 Strangler Fig gh2 tools routed across offline .ghz readers, local SQLite FTS5 knowledge storage, and the live Rhino 9 Gh2Bridge.</desc>
+  <rect x="0" y="0" width="920" height="420" rx="14" fill="#faf8f5" stroke="#d8cfc4" stroke-width="1.5" />
+
+  <text x="32" y="40" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#1a1410">Rook Grasshopper 2 Architecture (Strangler Fig + Generation Routing)</text>
+  <text x="32" y="62" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#5c5248">Generation routing chooses gh_* vs gh2_* by .ghz file, active document, or explicit intent - never Rhino version alone.</text>
+
+  <!-- Client / Agent -->
+  <rect x="32" y="96" width="190" height="284" rx="10" fill="#ffffff" stroke="#d8cfc4" stroke-width="1.5" />
+  <rect x="32" y="96" width="190" height="36" rx="10" fill="#1a1410" />
+  <rect x="32" y="120" width="190" height="12" fill="#1a1410" />
+  <text x="127" y="119" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" fill="#faf8f5">Agent / MCP Client</text>
+  <text x="50" y="160" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#1a1410">Skills &amp; Stages</text>
+  <text x="50" y="182" font-family="monospace" font-size="11.5" fill="#5c5248">grasshopper2/SKILL.md</text>
+  <text x="50" y="202" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">Design / Plan (read-only)</text>
+  <text x="50" y="222" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">Execute (bounded batch)</text>
+  <line x1="50" y1="244" x2="204" y2="244" stroke="#e8e1d7" stroke-width="1" />
+  <text x="50" y="268" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#9a4d2c">Profile Admission</text>
+  <text x="50" y="290" font-family="monospace" font-size="11.5" fill="#5c5248">full: all 21 gh2_* tools</text>
+  <text x="50" y="310" font-family="monospace" font-size="11.5" fill="#5c5248">readonly: inspect + query</text>
+  <text x="50" y="330" font-family="monospace" font-size="11.5" fill="#5c5248">lean: core discovery</text>
+
+  <!-- Arrow 1 -->
+  <line x1="222" y1="238" x2="262" y2="238" stroke="#9a4d2c" stroke-width="2" />
+  <polygon points="262,233 272,238 262,243" fill="#9a4d2c" />
+
+  <!-- Strangler Fig Router -->
+  <rect x="274" y="96" width="230" height="284" rx="10" fill="#ffffff" stroke="#9a4d2c" stroke-width="1.5" />
+  <rect x="274" y="96" width="230" height="36" rx="10" fill="#9a4d2c" />
+  <rect x="274" y="120" width="230" height="12" fill="#9a4d2c" />
+  <text x="389" y="119" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" fill="#faf8f5">Rook MCP Server (Strangler Fig)</text>
+  <text x="292" y="160" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#1a1410">Offline Handler Modules</text>
+  <text x="292" y="182" font-family="monospace" font-size="11.5" fill="#5c5248">gh2_graphroots_snapshot (path)</text>
+  <text x="292" y="202" font-family="monospace" font-size="11.5" fill="#5c5248">gh2_knowledge_* (3 tools)</text>
+  <text x="292" y="222" font-family="monospace" font-size="11.5" fill="#5c5248">gh2_graphroots_snapshot/push</text>
+  <line x1="292" y1="244" x2="486" y2="244" stroke="#e8e1d7" stroke-width="1" />
+  <text x="292" y="268" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#2f5d62">Live Instance Guards</text>
+  <text x="292" y="290" font-family="monospace" font-size="11.5" fill="#5c5248">target_rhino + port checks</text>
+  <text x="292" y="310" font-family="monospace" font-size="11.5" fill="#5c5248">host_generation_id</text>
+  <text x="292" y="330" font-family="monospace" font-size="11.5" fill="#5c5248">doc_identity + expected_epoch</text>
+  <text x="292" y="350" font-family="monospace" font-size="11.5" fill="#5c5248">Provenance SQLite WAL ledger</text>
+
+  <!-- Split Arrows -->
+  <line x1="504" y1="168" x2="546" y2="168" stroke="#2f5d62" stroke-width="2" />
+  <polygon points="546,163 556,168 546,173" fill="#2f5d62" />
+  <line x1="504" y1="306" x2="546" y2="306" stroke="#9a4d2c" stroke-width="2" />
+  <polygon points="546,301 556,306 546,311" fill="#9a4d2c" />
+
+  <!-- Offline Substrate -->
+  <rect x="558" y="96" width="330" height="132" rx="10" fill="#ffffff" stroke="#2f5d62" stroke-width="1.5" />
+  <rect x="558" y="96" width="330" height="32" rx="10" fill="#2f5d62" />
+  <rect x="558" y="116" width="330" height="12" fill="#2f5d62" />
+  <text x="723" y="117" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="600" fill="#faf8f5">Offline Path (Zero Rhino Process Required)</text>
+  <text x="576" y="152" font-family="monospace" font-size="11.5" fill="#1a1410">rook_gh2_reader / Rook.Gh2.Reader (.ghz)</text>
+  <text x="576" y="174" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">Byte-identical C#/Py3 .ghz archive topology</text>
+  <text x="576" y="196" font-family="monospace" font-size="11.5" fill="#1a1410">gh2-knowledge.sqlite3 (FTS5 DELETE mode)</text>
+  <text x="576" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">Bundled notes + local Rhino 9 docs + user notes</text>
+
+  <!-- Live Rhino 9 Path -->
+  <rect x="558" y="248" width="330" height="132" rx="10" fill="#ffffff" stroke="#d8cfc4" stroke-width="1.5" />
+  <rect x="558" y="248" width="330" height="32" rx="10" fill="#1a1410" />
+  <rect x="558" y="268" width="330" height="12" fill="#1a1410" />
+  <text x="723" y="269" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="600" fill="#faf8f5">Live Path: Rhino 9 + Gh2Bridge / Rook.Gh2</text>
+  <text x="576" y="304" font-family="monospace" font-size="11.5" fill="#1a1410">Gh2PolicyGuard -&gt; Gh2Runtime / Gh2Edit / Script</text>
+  <text x="576" y="326" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">Canvas objects, C#/Py3 scripts, clusters, MetaData</text>
+  <text x="576" y="348" font-family="monospace" font-size="11.5" fill="#9a4d2c">gh2_bake -&gt; rook.provenance.v1 (&lt;= 512 B stamp)</text>
+  <text x="576" y="368" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">Stamps Rhino 9 DocObjects for live staleness checks</text>
+</svg>

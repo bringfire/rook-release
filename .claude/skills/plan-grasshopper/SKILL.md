@@ -13,6 +13,8 @@ Convert an approved design, clear specification, or equivalent artifact into a d
 
 Planning is optional. Use it when size, destructive potential, cross-session handoff, existing-canvas preservation, or review risk justifies a durable artifact. Skipping the durable plan is valid when execution can perform the same bounded preflight in the current task.
 
+> **Grasshopper 2 routing:** If the plan targets a `.ghz` file, an active Grasshopper 2 document, or explicitly asks for Grasshopper 2 (never guess from Rhino 9 alone), follow `../grasshopper2/SKILL.md` for GH2 tool semantics while staying strictly read-only (`gh2_knowledge_query`, `gh2_library`, `gh2_snapshot`, `gh2_provenance` only — no mutations or knowledge writes).
+
 ## Admit the Planning Inputs
 
 Confirm that the source artifact resolves material design decisions and identifies the intended outcome. If semantics, topology, ownership, or preservation remain ambiguous, return those questions for approval rather than burying decisions in executable steps.

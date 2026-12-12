@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" role="img" aria-labelledby="gh2-know-title gh2-know-desc">
+  <title id="gh2-know-title">Grasshopper 2 Hybrid Knowledge Pipeline</title>
+  <desc id="gh2-know-desc">Shows bundled clean-room notes, local Rhino 9 installed corpus files, optional live gh2_library snapshot, and user learnings flowing into the rebuildable DELETE-mode SQLite FTS5 index queried offline by gh2_knowledge_query.</desc>
+  <rect x="0" y="0" width="920" height="380" rx="14" fill="#faf8f5" stroke="#d8cfc4" stroke-width="1.5" />
+
+  <text x="32" y="40" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#1a1410">GH2 Hybrid Knowledge Pipeline (Offline-First &amp; User-Shadowed)</text>
+  <text x="32" y="62" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#5c5248">Bundled notes stay clean-room in the wheel; installed Rhino 9 docs are indexed strictly on the user machine.</text>
+
+  <!-- Source boxes -->
+  <rect x="32" y="92" width="260" height="58" rx="8" fill="#ffffff" stroke="#d8cfc4" stroke-width="1.5" />
+  <text x="48" y="116" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="600" fill="#1a1410">1. Bundled Curated Notes</text>
+  <text x="48" y="136" font-family="monospace" font-size="11" fill="#5c5248">knowledge/gh2/notes/ (_bundled)</text>
+
+  <rect x="32" y="162" width="260" height="58" rx="8" fill="#ffffff" stroke="#d8cfc4" stroke-width="1.5" />
+  <text x="48" y="186" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="600" fill="#1a1410">2. Local Rhino 9 Install Corpus</text>
+  <text x="48" y="206" font-family="monospace" font-size="11" fill="#5c5248">*.spec, *.term, *.topic, XML docs</text>
+
+  <rect x="32" y="232" width="260" height="58" rx="8" fill="#ffffff" stroke="#2f5d62" stroke-width="1.5" />
+  <text x="48" y="256" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="600" fill="#2f5d62">3. Live gh2_library (Optional)</text>
+  <text x="48" y="276" font-family="monospace" font-size="11" fill="#5c5248">include_live_library=True only</text>
+
+  <rect x="32" y="302" width="260" height="58" rx="8" fill="#fffaf4" stroke="#9a4d2c" stroke-width="1.5" />
+  <text x="48" y="326" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="600" fill="#9a4d2c">4. User Notes (Highest Precedence)</text>
+  <text x="48" y="346" font-family="monospace" font-size="11" fill="#5c5248">&lt;data_dir&gt;/gh2-user-notes/*.json</text>
+
+  <!-- Arrows from sources -->
+  <line x1="292" y1="121" x2="368" y2="205" stroke="#5c5248" stroke-width="1.5" />
+  <line x1="292" y1="191" x2="368" y2="215" stroke="#5c5248" stroke-width="1.5" />
+  <line x1="292" y1="261" x2="368" y2="230" stroke="#2f5d62" stroke-width="1.5" stroke-dasharray="4 3" />
+  <line x1="292" y1="331" x2="368" y2="245" stroke="#9a4d2c" stroke-width="2" />
+  <polygon points="366,210 376,220 364,224" fill="#5c5248" />
+
+  <!-- Indexer & FTS5 -->
+  <rect x="378" y="138" width="252" height="176" rx="10" fill="#ffffff" stroke="#1a1410" stroke-width="1.5" />
+  <rect x="378" y="138" width="252" height="34" rx="10" fill="#1a1410" />
+  <rect x="378" y="160" width="252" height="12" fill="#1a1410" />
+  <text x="504" y="160" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="600" fill="#faf8f5">gh2_knowledge_index -&gt; SQLite FTS5</text>
+  <text x="396" y="196" font-family="monospace" font-size="11.5" fill="#1a1410">gh2-knowledge.sqlite3</text>
+  <text x="396" y="218" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">Journal mode: DELETE (no WAL sidecars)</text>
+  <text x="396" y="240" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">Single-writer file lock + atomic swap</text>
+  <text x="396" y="262" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">Exact note_id shadows bundled notes</text>
+  <text x="396" y="286" font-family="monospace" font-size="11" fill="#2f5d62">Offline default: zero Rhino needed</text>
+
+  <!-- Arrow to Query & Record -->
+  <line x1="630" y1="205" x2="676" y2="205" stroke="#1a1410" stroke-width="2" />
+  <polygon points="676,200 686,205 676,210" fill="#1a1410" />
+
+  <!-- Query box -->
+  <rect x="688" y="114" width="200" height="110" rx="10" fill="#ffffff" stroke="#2f5d62" stroke-width="1.5" />
+  <text x="704" y="140" font-family="monospace" font-size="12.5" font-weight="700" fill="#2f5d62">gh2_knowledge_query</text>
+  <text x="704" y="162" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">Available in full + readonly</text>
+  <text x="704" y="182" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">Read-only fallback when index unbuilt</text>
+  <text x="704" y="202" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">Advisory before gh2_library</text>
+
+  <!-- Record Learning loop -->
+  <rect x="688" y="246" width="200" height="106" rx="10" fill="#fffaf4" stroke="#9a4d2c" stroke-width="1.5" />
+  <text x="704" y="272" font-family="monospace" font-size="12.5" font-weight="700" fill="#9a4d2c">gh2_record_learning</text>
+  <text x="704" y="294" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">Atomic JSON write to user-notes</text>
+  <text x="704" y="314" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">Updates SQLite FTS5 immediately</text>
+  <text x="704" y="334" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" fill="#5c5248">Never automatic after execution</text>
+
+  <path d="M 688 332 Q 500 358 298 334" fill="none" stroke="#9a4d2c" stroke-width="1.5" stroke-dasharray="5 3" />
+  <polygon points="300,329 292,333 299,339" fill="#9a4d2c" />
+</svg>
