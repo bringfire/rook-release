@@ -1,6 +1,6 @@
 ---
 title: Install Rook
-description: Install Rook and connect it to Claude or ChatGPT — no terminal, no Git, no config files.
+description: Install Rook and connect it to Claude, ChatGPT or Antigravity — no terminal, no Git, no config files.
 sidebar:
   order: 2
 ---
@@ -11,9 +11,9 @@ Getting set up is a one-time thing, and you never need to open a terminal, insta
 Git, or edit a settings file. Afterwards, you just talk to your assistant.
 
 <div class="rook-download-wrap">
-  <a class="rook-download" href="https://github.com/bringfire/rook-release/releases/download/v1.9.0/Rook-Setup-1.9.0.exe" download>
+  <a class="rook-download" href="https://github.com/bringfire/rook-release/releases/download/v1.9.1/Rook-Setup-1.9.1.exe" download>
     <span class="rook-download-label">Download Rook for Windows</span>
-    <span class="rook-download-meta">v1.9.0 · Windows · Rhino&nbsp;8 &amp; 9</span>
+    <span class="rook-download-meta">v1.9.1 · Windows · Rhino&nbsp;8 &amp; 9</span>
   </a>
 </div>
 
@@ -21,6 +21,7 @@ Git, or edit a settings file. Afterwards, you just talk to your assistant.
 
 - **Windows** with **Rhino 8** and/or **Rhino 9** (plus optional **Revit 2024+** with Rhino.Inside.Revit for RookBIM, or **AutoCAD 2025+** with Rhino.Inside.AutoCAD for RookCAD)
 - One of these desktop apps, signed in:
+  - **Antigravity** with the Rook plugin supplied by the installer.
   - **[Claude](https://claude.ai/download)**, the desktop app. Rook works in its
     Chat, Cowork, and Code tabs.
   - **[ChatGPT](https://learn.chatgpt.com/docs/windows/windows-app)**, the desktop app
@@ -45,15 +46,15 @@ installer includes everything it runs.
 
 <Steps>
 
-1. Download **[Rook-Setup-1.9.0.exe](https://github.com/bringfire/rook-release/releases/download/v1.9.0/Rook-Setup-1.9.0.exe)**.
-   The [release page](https://github.com/bringfire/rook-release/releases/tag/v1.9.0)
+1. Download **[Rook-Setup-1.9.1.exe](https://github.com/bringfire/rook-release/releases/download/v1.9.1/Rook-Setup-1.9.1.exe)**.
+   The [release page](https://github.com/bringfire/rook-release/releases/tag/v1.9.1)
    lists its SHA-256 checksum and the FFmpeg and OCCT source bundles.
 
-2. Close Rhino, then run the installer. On the components page, keep these ticked
-   for the apps you use: **Claude Code / Claude Desktop MCP configuration** for
-   Claude, and **OpenAI Codex CLI MCP configuration + curated skills** for ChatGPT.
-   That is what connects Rook to them, so there is nothing to set up in the apps
-   themselves.
+2. Save your work and close Rhino and any hosts running Rhino.Inside. Run the
+   installer. Keep the components for the apps you use selected. Choose **Claude
+   Code / Claude Desktop MCP configuration** for Claude, **OpenAI Codex CLI MCP
+   configuration + curated skills** for ChatGPT or Codex, and **Antigravity
+   plugin + MCP configuration + curated skills** for Antigravity.
    {/* screenshot: installer components page with Claude and Codex ticked */}
 
 3. Let it finish. The last step takes a few minutes while it prepares Rook's
@@ -73,6 +74,11 @@ installer includes everything it runs.
    Closing the window is not always enough.
 
    <Tabs syncKey="assistant-app">
+     <TabItem label="Antigravity">
+       Quit and reopen Antigravity. Start a new chat and check that the Rook
+       plugin is enabled. If you previously added Rook by hand, check for a
+       duplicate server before adding any configuration.
+     </TabItem>
      <TabItem label="Claude">
        Right-click the **Claude** icon in the notification area (near the clock) and
        choose **Quit**, then open Claude again.
@@ -113,6 +119,9 @@ step by step, or creating Chirp components.
     The plugin is saved to your Claude account, so the skills appear in Chat, Cowork,
     and the Code tab without installing anything again.
   </TabItem>
+  <TabItem label="Antigravity">
+    The Rook plugin includes all ten skills. You can use them in a new chat.
+  </TabItem>
   <TabItem label="ChatGPT">
     Nothing to do. The installer already gave Codex the same ten Rook skills.
   </TabItem>
@@ -126,6 +135,7 @@ nothing.
 :::tip[Paste this to your assistant]
 ```text
 Rook connection check. Use only the Rook tools (Rhino/Grasshopper MCP), never any screen-control, computer-use or Windows-control tool, and change nothing.
+Call rhino_sessions first. If several windows are open, ask me to choose one and pass its session ID on every call. Put session inside arguments when using rook_tools_call.
 1. Call rhino_ping and report the result.
 2. Call rhino_document and report the document name and object count.
 3. Call gh_status and report whether Grasshopper is available.

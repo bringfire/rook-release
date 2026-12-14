@@ -1,14 +1,14 @@
 ---
 title: Set Up & Verify
-description: Three prompts to paste into Claude or ChatGPT — check the connection, check the skills, and fix anything that's wrong — plus how to choose approvals.
+description: Three prompts to paste into Claude, ChatGPT or Antigravity — check the connection, check the skills, and fix anything that's wrong — plus how to choose approvals.
 sidebar:
   order: 3
 ---
 
-After [installing Rook](/rook-release/start/install/), you check it by pasting a
-prompt into your assistant. Each prompt below was tested in Claude (Chat, Cowork, and
-the Code tab) and in the ChatGPT desktop app. Start a **new conversation** for each
-one.
+After [installing Rook](/rook-release/start/install/), start a new conversation
+for each check. In Antigravity and Claude Desktop, several chats can share the
+same connection. If you have several Rhino windows open, ask your assistant to
+list them with `rhino_sessions` and confirm which one you want to use.
 
 ## 1. Check the connection
 
@@ -17,6 +17,7 @@ This only reads from Rhino; it changes nothing.
 :::tip[Paste this to your assistant]
 ```text
 Rook connection check. Use only the Rook tools (Rhino/Grasshopper MCP), never any screen-control, computer-use or Windows-control tool, and change nothing.
+Call rhino_sessions first. If several windows are open, ask me to choose one and pass its session ID on every call. Put session inside arguments when using rook_tools_call.
 1. Call rhino_ping and report the result.
 2. Call rhino_document and report the document name and object count.
 3. Call gh_status and report whether Grasshopper is available.
