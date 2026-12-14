@@ -24,6 +24,14 @@ RookVision works as a round-trip:
 4. **Return** — approved results come back into the document as a PictureFrame,
    a material, or a reference.
 
+## Generate or Studio?
+
+Use **Generate** to capture a Rhino viewport and edit that image. Check the
+capture shown beside your prompt before estimating or submitting the job.
+
+Use **Studio** to start from a text prompt with FLUX.1 Schnell on fal.ai or
+Replicate. If you choose an image-editing model, supply a source image.
+
 ## What it's for
 
 - **Presentation** — turn a working view into a rendered image without leaving Rhino
@@ -31,6 +39,10 @@ RookVision works as a round-trip:
 - **Communication** — produce something to share or react to
 
 ## Video
+
+For **Gemini Omni** video, choose Google AI Studio or fal.ai. If your workplace
+provides only a fal.ai key, select the fal.ai route directly. Check the provider
+and estimate before confirming.
 
 RookVision also generates video with **Veo 3.1** (Standard, Fast, and Lite):
 text-to-video, image-to-video, and first/last-frame video.
@@ -43,14 +55,14 @@ text-to-video, image-to-video, and first/last-frame video.
 
 ## Providers and fallback
 
-Google is the primary provider for Nano Banana images and Veo video. You can use it
-with your own Google AI Studio key, or through **Google Enterprise**: your
-organization's own Google Cloud project (Vertex AI), billed to that project. Sign
+For **Nano Banana 3**, choose the Google AI Studio or fal.ai entry that matches
+your key. For models marked **Google Enterprise**, your organization uses its
+Google Cloud project (Vertex AI) for billing. Sign
 in with a Google account or a Microsoft 365 / Entra identity in RookChat Settings →
 Enterprise Google, then choose a "Google Enterprise" model.
 
-If you store a **fal.ai** key, RookVision falls back to fal.ai for Nano Banana
-images, prompt enhancement, and Veo 3.1 video in two cases:
+On routes that offer fallback, RookVision can use a stored **fal.ai** key for
+Nano Banana images, prompt enhancement and Veo 3.1 video in these cases:
 
 - no Google key is stored, or Google rejects the stored key;
 - for video, Google could not be reached before it accepted the job.

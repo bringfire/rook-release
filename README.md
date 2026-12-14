@@ -15,7 +15,7 @@
 ---
 
 - 📖 **Documentation** — https://bringfire.github.io/rook-release/
-- ⬇️ **Download** — **[Rook-Setup-1.9.0.exe](https://github.com/bringfire/rook-release/releases/download/v1.9.0/Rook-Setup-1.9.0.exe)** (direct) · [latest release](https://github.com/bringfire/rook-release/releases/latest) · [all releases](https://github.com/bringfire/rook-release/releases)
+- ⬇️ **Download** — **[Rook-Setup-1.9.1.exe](https://github.com/bringfire/rook-release/releases/download/v1.9.1/Rook-Setup-1.9.1.exe)** (direct) · [latest release](https://github.com/bringfire/rook-release/releases/latest) · [all releases](https://github.com/bringfire/rook-release/releases)
 - 💬 **Support** — [Issues](https://github.com/bringfire/rook-release/issues) · bringfiregames@gmail.com
 
 ## What is Rook?
@@ -27,15 +27,15 @@ stage you're in, and it's flexible enough that you decide what that help looks
 like: heavy geometry and analysis, Python/C# Grasshopper scripts, layer and block
 management, document-level operations, visualization, and more.
 
-Works with the Claude and ChatGPT desktop apps, and other MCP-capable assistants,
+Works with Claude Desktop, ChatGPT, Codex, Antigravity and other MCP clients,
 with any model provider (Claude, GPT, or local models): **bring your own key**.
 
 ## Install
 
 No terminal, Git, or config files needed.
 
-1. Install the **Claude** or **ChatGPT** desktop app first.
-2. Download and run the installer: [Rook-Setup-1.9.0.exe](https://github.com/bringfire/rook-release/releases/download/v1.9.0/Rook-Setup-1.9.0.exe), or the [latest release](https://github.com/bringfire/rook-release/releases/latest). It adds Rook to Rhino&nbsp;8 and Rhino&nbsp;9 (Grasshopper&nbsp;1 &amp; 2) and connects it to your app.
+1. Install and open the desktop app you plan to use, such as **Claude**, **ChatGPT** or **Antigravity**.
+2. Download and run the installer: [Rook-Setup-1.9.1.exe](https://github.com/bringfire/rook-release/releases/download/v1.9.1/Rook-Setup-1.9.1.exe), or the [latest release](https://github.com/bringfire/rook-release/releases/latest). It adds Rook to Rhino&nbsp;8 and Rhino&nbsp;9 (Grasshopper&nbsp;1 &amp; 2) and connects it to your app.
 3. Start Rhino, fully quit and reopen your app, and paste the connection check from the docs.
 
 Full, step-by-step instructions: **https://bringfire.github.io/rook-release/start/install/**
@@ -50,8 +50,8 @@ Command-line users can run `/plugin marketplace add bringfire/rook-release` and
 
 ## Privacy
 
-Rook is local-first and bring-your-own-key — your designs, prompts, and results
-stay on your machine. See [PRIVACY.md](PRIVACY.md).
+Rook runs locally. When you use a cloud model, your requests and any included
+media go directly to the provider you choose. See [PRIVACY.md](PRIVACY.md).
 
 ---
 
