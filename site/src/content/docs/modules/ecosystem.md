@@ -20,8 +20,12 @@ Ecosystem splits it across *files* — the natural unit of a real project.
   - one file doing in-file modelling
   - one mostly deterministic
   - one running retry loops
-- **Fan-in** — the results recombine through native Rhino composition:
-  worksessions, import, linked models, references, and blocks → a master model.
+- **Fan-in & cross-tool sync** — the results recombine through native Rhino
+  composition (worksessions, import, linked models, references, blocks),
+  in-place identity-preserving Grasshopper 1 & 2 bakes (`Pear.MetaData` and
+  GraphRoots continuity), Revit Rhino.Inside (`RookBIM`), AutoCAD (`RookCAD`),
+  and Speckle model sync (`DISPLAY_INSTANCE` geometry and spatial diff checks) →
+  a master model.
 
 ## The entity model
 

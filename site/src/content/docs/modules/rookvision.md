@@ -87,6 +87,15 @@ directly, plus expanded local media workflows in Rook 1.9.0:
   use the `Rook.GhMedia` Grasshopper plugin with native Rhino Z-buffer depth pass
   capture for compositing and Camera Rig workflows.
 
+### Added in Rook 1.9.2
+
+- **Tripo v3 & 3D Gallery** — Tripo v3 3D reconstruction, PBR Smart Import fixes,
+  and an integrated 3D Gallery inspector in RookVision.
+- **Depth & Nano Banana 3 camera steering** — frustum-locked depth parameters
+  for consistent camera framing alongside Nano Banana 3 generation steering.
+- **`Rook.GhMedia` NLE & capture upgrades** — multi-track NLE timeline cards,
+  dynamic pickers, and accurate display-mode viewport capture.
+
 Each model shows its own controls in the panel, and every paid job is quoted before
 it runs. Agents get the same models, controls, and quotes through Rook's image and
 video tools.

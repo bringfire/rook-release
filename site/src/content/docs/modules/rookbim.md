@@ -22,10 +22,16 @@ slow. RookBIM lets you just ask:
 
 ## What it helps with
 
-- **Querying** — find elements by category, level, or property
-- **Inspecting** — read the parameters attached to an element
-- **Selecting** — pull together a set to act on
-- **Coordination** — get a quick read on what a model contains
+- **Querying & document catalog** — find elements by category, level, or property,
+  inspect bounding boxes and `ifcGuid` metadata, and summarize the active Revit
+  document catalog.
+- **Inspecting** — read the parameters attached to an element.
+- **Bidirectional selection** — select elements in Revit from properties, levels,
+  or matching Rhino provenance.
+- **Preset export & Rhino targeting** — filter Revit exports by level, apply
+  category-based layer coloring (`colorPolicy`), stamp `revit.documentKey`, and
+  target the intended Rhino session strictly on import.
+- **Coordination** — get a quick read on what a model contains.
 
 ## Changing the Revit model
 
